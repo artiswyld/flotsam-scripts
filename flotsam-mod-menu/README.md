@@ -16,6 +16,19 @@ Everything goes through the game's own classes (`Community`, `Storage`, `Invento
 `SubInventory`, `TechTree`, `CommunityResearch`, `Vitals`, `Morale`), so the storage UI, resource
 totals, research panel, drifter panel and morale display all stay consistent.
 
+## Easy install (EXE)
+
+Run **`dist/FlotsamModMenu-Setup.exe`** and confirm the Windows permission prompt if it appears.
+The installer finds your Flotsam folder, copies BepInEx 5.4.23.6 and the plugin into it, removes the
+old `FlotsamAllResources` plugin, and closes when you press Enter.
+
+- `FlotsamModMenu-Setup.exe` — install (asks for the game folder if it is not in a usual place)
+- `FlotsamModMenu-Setup.exe --uninstall` — remove the plugin (keeps BepInEx for other mods)
+- `FlotsamModMenu-Setup.exe --silent "C:\path\to\Flotsam"` — install with no prompts
+
+The EXE is one file and includes the .NET runtime, so it needs no setup on the target PC.
+It is built from `installer/` with `dotnet publish -c Release -o publish`.
+
 ## What to install
 
 1. **BepInEx 5.4.23.6 (Windows x64)** — the Mono build, *not* the BepInEx 6 / IL2CPP beta.

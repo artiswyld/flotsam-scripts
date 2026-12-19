@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>FlotsamModMenu-Setup</AssemblyName>
+    <RootNamespace>FlotsamModMenuSetup</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Version>2.0.0</Version>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- BepInEx 5.4.23.6 + FlotsamModMenu.dll, packed into dist/FlotsamModMenu-BepInEx-5.4.23.6.zip -->
+    <EmbeddedResource Include="..\dist\FlotsamModMenu-BepInEx-5.4.23.6.zip" LogicalName="payload.zip" />
+  </ItemGroup>
+
+</Project>
